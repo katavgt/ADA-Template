@@ -1,9 +1,22 @@
+---
 theme: jekyll-theme-minimal
-title: "Shared Interests, Shared Enemies: Exploring Reddit’s Social Landscape"
-description: "How Negative Interactions Shape Relationships Between Reddit Communities"
+title: Shared Interests, Shared Enemies
+description: How negative interactions shape relationships between Reddit communities (ADA 2026, group 66)
 show_downloads: False
 navigation:
   - title: Home
     url: /
-  - title: Test hihi
-    url: TEST
+  - title: The data
+    url: data
+  - title: "1. After the attack"
+    url: rq1
+  - title: "2. Shared enemies"
+    url: rq2
+  - title: "3. Predicting escalation"
+    url: rq3
+  - title: "4. Finding your community"
+    url: rq4
+  - title: About
+    url: about
+
+---
