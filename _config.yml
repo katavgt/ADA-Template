@@ -5,15 +5,10 @@ description: "What happens after one Reddit community attacks another? Three and
 # Footer: team and links
 team:
   - name: Aurélien
-    role: "Chapters 1 and 3"
   - name: Eloi
-    role: "Chapters 1 and 4"
   - name: Katharina
-    role: "Chapters 1 and 3"
   - name: Margaux
-    role: "Chapters 2 and 3"
   - name: Maud
-    role: "Chapters 2 and 4"
 
 links:
   - title: Project repository
