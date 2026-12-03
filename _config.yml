@@ -1,22 +1,33 @@
----
-theme: jekyll-theme-minimal
-title: Shared Interests, Shared Enemies
-description: How negative interactions shape relationships between Reddit communities (ADA 2026, group 66)
-show_downloads: False
-navigation:
-  - title: Home
-    url: /
-  - title: The data
-    url: data
-  - title: "1. After the attack"
-    url: rq1
-  - title: "2. Shared enemies"
-    url: rq2
-  - title: "3. Predicting escalation"
-    url: rq3
-  - title: "4. Finding your community"
-    url: rq4
-  - title: About
-    url: about
+title: "Shared Interests, Shared Enemies"
+short_title: "Shared Enemies"
+description: "What happens after one Reddit community attacks another? Three and a half years of links between 67,180 subreddits."
 
----
+# Footer: team and links
+team:
+  - name: Aurélien
+    role: "Chapters 1 and 3"
+  - name: Eloi
+    role: "Chapters 1 and 4"
+  - name: Katharina
+    role: "Chapters 1 and 3"
+  - name: Margaux
+    role: "Chapters 2 and 3"
+  - name: Maud
+    role: "Chapters 2 and 4"
+
+links:
+  - title: Project repository
+    url: https://github.com/epfl-ada/ada2026-ada-2026-project-group-66
+  - title: Website repository
+    url: https://github.com/katavgt/ADA-Template
+  - title: Applied Data Analysis (CS-401)
+    url: https://epfl-ada.github.io/
+  - title: Reddit Hyperlink Network (SNAP)
+    url: https://snap.stanford.edu/data/soc-RedditHyperlinks.html
+
+# Files that should not be published
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - LICENSE
+  - README.md
