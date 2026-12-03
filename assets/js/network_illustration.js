@@ -1,4 +1,4 @@
-// Hero network illustration and active-section highlighting for the data story.
+// Illustration du reseau debut de site
 (function () {
   "use strict";
 
